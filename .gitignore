@@ -43,3 +43,6 @@ yarn-error.*
 # APK gerado (distribuir via GitHub Releases)
 *.apk
 *.aab
+
+# Configurações locais do Claude Code
+.claude/
