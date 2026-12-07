@@ -1,6 +1,5 @@
 # Lista de Mercado 🛒
 
-![Ícone do app](icon-preview.png)
 
 App Android/iOS de lista de compras com tema escuro, feito com **Expo SDK 58 + React Native 0.88 + TypeScript**.
 
