@@ -46,3 +46,4 @@ yarn-error.*
 
 # Configurações locais do Claude Code
 .claude/
+AGENTS.md
