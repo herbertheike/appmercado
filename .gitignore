@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# APK gerado (distribuir via GitHub Releases)
+*.apk
+*.aab
